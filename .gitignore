@@ -23,25 +23,13 @@ venv/
 ENV/
 env/
 
-# PHP
-vendor/
-composer.lock
-.php_cs.cache
-
 # IDEs
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
-
-# Environment
-.env
-.env.local
-
-# OS
 .DS_Store
-Thumbs.db
 
 # Logs
 *.log
